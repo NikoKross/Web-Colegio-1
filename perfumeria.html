@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumería - Delfy Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <!-- Logo/Nombre de la tienda -->
+                <a href="index.html" class="nav-logo">
+                    <span>Delfy</span> Store
+                </a>
+                
+                <!-- Menú principal -->
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="cuidado-personal.html">Cuidado Personal</a></li>
+                    <li><a href="maquillaje.html">Maquillaje</a></li>
+                    <li><a href="perfumeria.html" class="active">Perfumería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                
+                <!-- Barra de búsqueda -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" placeholder="Buscar productos..." class="search-input">
+                        <button class="search-btn">
+                            <span class="search-icon">🔍</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Carrito de compras -->
+                <div class="cart-container">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count">1</span>
+                    </button>
+                    <div class="cart-dropdown" id="cartDropdown">
+                        <div class="cart-header">
+                            <h3>Carrito de Compras</h3>
+                            <button class="close-cart" onclick="toggleCart()">×</button>
+                        </div>
+                        <div class="cart-items">
+                            <div class="cart-item">
+                                <img src="img/perfumes mujeres.jpg" alt="Perfume de Mujer">
+                                <div class="cart-item-info">
+                                    <h4>Perfume Elegante Mujer</h4>
+                                    <p class="cart-item-price">$45,000</p>
+                                    <div class="cart-item-quantity">
+                                        <button class="qty-btn">-</button>
+                                        <span>1</span>
+                                        <button class="qty-btn">+</button>
+                                    </div>
+                                </div>
+                                <button class="remove-item">×</button>
+                            </div>
+                        </div>
+                        <div class="cart-footer">
+                            <div class="cart-total">
+                                <span>Total:</span>
+                                <span class="total-price">$45,000</span>
+                            </div>
+                            <button class="btn-checkout">Finalizar Compra</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-categoria">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Perfumería</h1>
+                <p>Descubre fragancias únicas y elegantes. Desde perfumes de lujo hasta colonias frescas para cada ocasión.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">18</span>
+                        <span class="stat-label">Productos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.7</span>
+                        <span class="stat-label">Calificación</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Envío</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="img/perfumeria-hero.jpg" alt="Perfumería">
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos de Perfumería -->
+    <section class="productos-categoria">
+        <div class="container">
+            <h2>Productos de Perfumería</h2>
+            <div class="productos-grid">
+                                 <!-- Producto 1 -->
+                 <div class="producto">
+                     <div class="producto-badge">Más Vendido</div>
+                     <img src="img/perfumes mujeres.jpg" alt="Perfume de Mujer">
+                     <h3>Perfume Elegante Mujer</h3>
+                     <p class="precio">$45,000</p>
+                     <p class="descripcion">Fragancia sofisticada y duradera. Notas florales y amaderadas.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (189 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 2 -->
+                 <div class="producto">
+                     <div class="producto-badge">Nuevo</div>
+                     <img src="img/Perfimes hombres.jpg" alt="Perfume de Hombre">
+                     <h3>Perfume Elegante Hombre</h3>
+                     <p class="precio">$48,000</p>
+                     <p class="descripcion">Fragancia amaderada y especiada. Elegante y sofisticado.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (145 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 3 -->
+                 <div class="producto">
+                     <img src="img/perfumes mujeres.jpg" alt="Perfume Romántico">
+                     <h3>Perfume Romántico</h3>
+                     <p class="precio">$52,000</p>
+                     <p class="descripcion">Fragancia romántica con notas de rosa y vainilla.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (167 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 4 -->
+                 <div class="producto">
+                     <div class="producto-badge">Oferta</div>
+                     <img src="img/Perfimes hombres.jpg" alt="Colonia Deportiva">
+                     <h3>Colonia Deportiva</h3>
+                     <p class="precio">$22,000</p>
+                     <p class="descripcion">Aroma fresco y energizante. Perfecto para deportes.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (98 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 5 -->
+                 <div class="producto">
+                     <img src="img/perfumes mujeres.jpg" alt="Perfume Floral">
+                     <h3>Perfume Floral Suave</h3>
+                     <p class="precio">$38,000</p>
+                     <p class="descripcion">Fragancia floral delicada. Notas de jazmín y peonía.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (178 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 6 -->
+                 <div class="producto">
+                     <img src="img/Perfimes hombres.jpg" alt="Perfume Nocturno">
+                     <h3>Perfume Nocturno</h3>
+                     <p class="precio">$55,000</p>
+                     <p class="descripcion">Fragancia sensual y misteriosa. Ideal para la noche.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (156 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 7 -->
+                 <div class="producto">
+                     <div class="producto-badge">Popular</div>
+                     <img src="img/perfumes mujeres.jpg" alt="Agua de Perfume">
+                     <h3>Agua de Perfume</h3>
+                     <p class="precio">$32,000</p>
+                     <p class="descripcion">Concentración media. Duración prolongada.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (123 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 8 -->
+                 <div class="producto">
+                     <img src="img/Perfimes hombres.jpg" alt="Colonia Clásica">
+                     <h3>Colonia Clásica</h3>
+                     <p class="precio">$28,000</p>
+                     <p class="descripcion">Aroma clásico y elegante. Duración media.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (134 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 9 -->
+                 <div class="producto">
+                     <img src="img/perfumes mujeres.jpg" alt="Perfume de Lujo">
+                     <h3>Perfume de Lujo</h3>
+                     <p class="precio">$65,000</p>
+                     <p class="descripcion">Fragancia exclusiva y sofisticada.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (89 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 10 -->
+                 <div class="producto">
+                     <div class="producto-badge">Nuevo</div>
+                     <img src="img/Perfimes hombres.jpg" alt="Colonia Fresca">
+                     <h3>Colonia Fresca Citrus</h3>
+                     <p class="precio">$18,500</p>
+                     <p class="descripcion">Aroma cítrico y refrescante. Ideal para el día a día.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (112 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías Relacionadas -->
+    <section class="categorias-relacionadas">
+        <div class="container">
+            <h2>También te puede interesar</h2>
+            <div class="categoria-grid">
+                <a href="cuidado-personal.html" class="categoria">
+                    <img src="img/cuidado-personal.jpg" alt="Cuidado Personal">
+                    <h3>Cuidado Personal</h3>
+                    <p>Productos para el cuidado de tu piel</p>
+                </a>
+                <a href="maquillaje.html" class="categoria">
+                    <img src="img/maquillaje.jpg" alt="Maquillaje">
+                    <h3>Maquillaje</h3>
+                    <p>Todo para resaltar tu belleza natural</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Delfy Store</h3>
+                    <p>Tu tienda de belleza de confianza</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📧 info@delfystore.com</p>
+                    <p>📱 +54 11 1234-5678</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horarios</h3>
+                    <p>Lunes a Viernes: 9:00 - 18:00</p>
+                    <p>Sábados: 9:00 - 14:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Delfy Store. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para el carrito -->
+    <script>
+        function toggleCart() {
+            const cartDropdown = document.getElementById('cartDropdown');
+            cartDropdown.classList.toggle('show');
+        }
+
+        // Cerrar carrito al hacer clic fuera de él
+        document.addEventListener('click', function(event) {
+            const cartContainer = document.querySelector('.cart-container');
+            const cartDropdown = document.getElementById('cartDropdown');
+            
+            if (!cartContainer.contains(event.target) && cartDropdown.classList.contains('show')) {
+                cartDropdown.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

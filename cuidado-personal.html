@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidado Personal - Delfy Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <!-- Logo/Nombre de la tienda -->
+                <a href="index.html" class="nav-logo">
+                    <span>Delfy</span> Store
+                </a>
+                
+                <!-- Menú principal -->
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="cuidado-personal.html" class="active">Cuidado Personal</a></li>
+                    <li><a href="maquillaje.html">Maquillaje</a></li>
+                    <li><a href="perfumeria.html">Perfumería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                
+                <!-- Barra de búsqueda -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" placeholder="Buscar productos..." class="search-input">
+                        <button class="search-btn">
+                            <span class="search-icon">🔍</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Carrito de compras -->
+                <div class="cart-container">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count">2</span>
+                    </button>
+                    <div class="cart-dropdown" id="cartDropdown">
+                        <div class="cart-header">
+                            <h3>Carrito de Compras</h3>
+                            <button class="close-cart" onclick="toggleCart()">×</button>
+                        </div>
+                        <div class="cart-items">
+                            <div class="cart-item">
+                                <img src="img/Serum facial.jpg" alt="Sérum Facial">
+                                <div class="cart-item-info">
+                                    <h4>Sérum Facial Hidratante</h4>
+                                    <p class="cart-item-price">$18,500</p>
+                                    <div class="cart-item-quantity">
+                                        <button class="qty-btn">-</button>
+                                        <span>1</span>
+                                        <button class="qty-btn">+</button>
+                                    </div>
+                                </div>
+                                <button class="remove-item">×</button>
+                            </div>
+                        </div>
+                        <div class="cart-footer">
+                            <div class="cart-total">
+                                <span>Total:</span>
+                                <span class="total-price">$18,500</span>
+                            </div>
+                            <button class="btn-checkout">Finalizar Compra</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-categoria">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Cuidado Personal</h1>
+                <p>Descubre los mejores productos para el cuidado de tu piel. Hidratación, limpieza y protección en un solo lugar.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Productos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.8</span>
+                        <span class="stat-label">Calificación</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Envío</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="img/cuidado-personal-hero.jpg" alt="Cuidado Personal">
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos de Cuidado Personal -->
+    <section class="productos-categoria">
+        <div class="container">
+            <h2>Productos de Cuidado Personal</h2>
+            <div class="productos-grid">
+                                 <!-- Producto 1 -->
+                 <div class="producto">
+                     <div class="producto-badge">Más Vendido</div>
+                     <img src="img/Serum facial.jpg" alt="Sérum Facial">
+                     <h3>Sérum Facial Hidratante</h3>
+                     <p class="precio">$18,500</p>
+                     <p class="descripcion">Hidratación profunda y reparación de la piel.</p>
+
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 2 -->
+                 <div class="producto">
+                     <div class="producto-badge">Nuevo</div>
+                     <img src="img/limpiador facial.jpg" alt="Limpiador Facial">
+                     <h3>Limpiador Facial Suave</h3>
+                     <p class="precio">$12,000</p>
+                     <p class="descripcion">Limpieza profunda sin resecar la piel.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (89 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 3 -->
+                 <div class="producto">
+                     <img src="img/Toallitas desmaquillantes.jpg" alt="Toallitas Desmaquillantes">
+                     <h3>Toallitas Desmaquillantes</h3>
+                     <p class="precio">$9,500</p>
+                     <p class="descripcion">Limpieza rápida y efectiva sin irritar la piel.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (203 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 4 -->
+                 <div class="producto">
+                     <div class="producto-badge">Oferta</div>
+                     <img src="img/Mascara puntos negros.jpg" alt="Mascarilla Puntos Negros">
+                     <h3>Mascarilla Puntos Negros</h3>
+                     <p class="precio">$13,500</p>
+                     <p class="descripcion">Elimina puntos negros y purifica la piel.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (167 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 5 -->
+                 <div class="producto">
+                     <img src="img/Polvos de hadas.jpg" alt="Polvos de Hadas">
+                     <h3>Polvos de Hadas</h3>
+                     <p class="precio">$11,000</p>
+                     <p class="descripcion">Polvos mágicos para un acabado perfecto.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (94 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 6 -->
+                 <div class="producto">
+                     <img src="img/Mascarilla de pelo.jpg" alt="Mascarilla de Pelo">
+                     <h3>Mascarilla de Pelo</h3>
+                     <p class="precio">$16,000</p>
+                     <p class="descripcion">Nutrición profunda para el cabello.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (142 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 7 -->
+                 <div class="producto">
+                     <div class="producto-badge">Popular</div>
+                     <img src="img/Ampolla de pelo.jpg" alt="Ampolla de Pelo">
+                     <h3>Ampolla de Pelo</h3>
+                     <p class="precio">$14,500</p>
+                     <p class="descripcion">Tratamiento intensivo para el cabello.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (78 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+
+                 <!-- Producto 8 -->
+                 <div class="producto">
+                     <div class="producto-badge">Nuevo</div>
+                     <img src="img/Espejos C.S Peine.jpg" alt="Espejos y Peines">
+                     <h3>Kit Espejos y Peines</h3>
+                     <p class="precio">$8,500</p>
+                     <p class="descripcion">Kit completo para el cuidado del cabello.</p>
+                     <div class="producto-rating">
+                         ⭐⭐⭐⭐⭐ (112 reseñas)
+                     </div>
+                     <button class="btn-comprar">Agregar al Carrito</button>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías Relacionadas -->
+    <section class="categorias-relacionadas">
+        <div class="container">
+            <h2>También te puede interesar</h2>
+            <div class="categoria-grid">
+                <a href="maquillaje.html" class="categoria">
+                    <img src="img/maquillaje.jpg" alt="Maquillaje">
+                    <h3>Maquillaje</h3>
+                    <p>Todo para resaltar tu belleza natural</p>
+                </a>
+                <a href="perfumeria.html" class="categoria">
+                    <img src="img/perfumeria.jpg" alt="Perfumería">
+                    <h3>Perfumería</h3>
+                    <p>Fragancias y perfumes de alta calidad</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Delfy Store</h3>
+                    <p>Tu tienda de belleza de confianza</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📧 info@delfystore.com</p>
+                    <p>📱 +54 11 1234-5678</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horarios</h3>
+                    <p>Lunes a Viernes: 9:00 - 18:00</p>
+                    <p>Sábados: 9:00 - 14:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Delfy Store. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para el carrito -->
+    <script>
+        function toggleCart() {
+            const cartDropdown = document.getElementById('cartDropdown');
+            cartDropdown.classList.toggle('show');
+        }
+
+        // Cerrar carrito al hacer clic fuera de él
+        document.addEventListener('click', function(event) {
+            const cartContainer = document.querySelector('.cart-container');
+            const cartDropdown = document.getElementById('cartDropdown');
+            
+            if (!cartContainer.contains(event.target) && cartDropdown.classList.contains('show')) {
+                cartDropdown.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>
